@@ -1,0 +1,9 @@
+{
+    "appName": "Deligo",
+    "apiBaseUrl": "https://deligo.vtlabs.dev/api/admin",
+    "mapsApiKey": "",
+    "developerName": "Verbose Techlabs LLP",
+    "developerUrl": "http://verbosetechlabs.com/",
+    "defaultCategoryScope": "ecommerce",
+    "defaultBannerScope": "ecommerce"
+}
